@@ -1,3 +1,3 @@
 # Agiil wiki
 
-* [Client side architecture]
+* [Client-side architecture](ClientSideArchitecture)
