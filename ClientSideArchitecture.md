@@ -6,4 +6,8 @@ I have installed **WebPack** (from Node/npm) in order to make a number of techno
 I am also expecting to perform some kind of *transpiling* or similar, currently planned to be **BabelJS** for transpiling the latest ECMSScript into ES5 (supported by all of my target browsers).
 
 ## Decisions not made
-I am currently planning on using **KnockoutJS** for MVVM, and choosing to eschew Angular, as it is a huge framework with massive buy-in.  However, this decision is not yet concrete.
+I am currently planning on using **ReactJS** alongside **Redux** for MVVM.
+
+I have taken a look at **KnockoutJS** and nearly selected this, but it is now too old a framework, with a rather uncertain-looking future.
+
+I have also evaluated **Angular** but IMO this is too large and too opinionated.  *Once I begin down the Angular path, forever will it dominate my destiny* (hehe).
